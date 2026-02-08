@@ -1,0 +1,303 @@
+# =============================================================================
+# TVDU-LoreQa Corpus Sources
+# =============================================================================
+# This file organizes all wiki URLs by show (canon) and category.
+# Use `python src/ingest_fandom.py --canon TVD` to ingest a specific canon.
+# Use `python src/ingest_fandom.py --all` to ingest everything.
+#
+# Categories help organize pages for each show:
+#   - characters: Main and recurring characters
+#   - species: Supernatural species/creature types
+#   - locations: Important places
+#   - artifacts: Objects, weapons, mystical items
+#   - concepts: Powers, curses, bonds, magic systems
+#   - events: Major plot events (optional, can add later)
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# THE VAMPIRE DIARIES (TVD) - Seasons 1-8
+# -----------------------------------------------------------------------------
+# NOTE: This section includes all URLs from the original seed_urls.txt
+# plus additional organized entries.
+# -----------------------------------------------------------------------------
+TVD:
+  wiki_base: "https://vampirediaries.fandom.com/wiki"
+  
+  characters:
+    # Main Cast
+    - Elena_Gilbert
+    - Stefan_Salvatore
+    - Damon_Salvatore
+    - Bonnie_Bennett
+    - Caroline_Forbes
+    - Jeremy_Gilbert
+    - Matt_Donovan
+    - Tyler_Lockwood
+    - Alaric_Saltzman
+    - Lorenzo_St._John
+    
+    # Petrova Doppelgangers
+    - Katerina_Petrova
+    - Tatia
+    - Amara
+    - Nadia_Petrova
+    
+    # Mikaelsons (appearing in TVD)
+    - Niklaus_Mikaelson
+    - Elijah_Mikaelson
+    - Rebekah_Mikaelson
+    - Kol_Mikaelson
+    - Finn_Mikaelson
+    - Mikael
+    - Esther_Mikaelson
+    
+    # Villains / Antagonists
+    - Silas
+    - Qetsiyah
+    - Malachai_Parker
+    - Arcadius
+    - Sybil
+    - Seline
+    - Julian_(Season_Seven)
+    
+    # Supporting / Recurring
+    - Jenna_Sommers
+    - John_Gilbert
+    - Isobel_Flemming
+    - Lexi_Branson
+    - Rose-Marie
+    - Annabelle
+    - Pearl
+    - Mason_Lockwood
+    - Jules
+    - Hayley_Marshall-Kenner
+    - Olivia_Parker
+    - Lucas_Parker
+    - Josette_Laughlin
+    - Lillian_Salvatore
+    - Valerie_Tulle
+    - Giuseppe_Salvatore
+    
+  species:
+    - Vampire
+    - Werewolf
+    - Witch
+    - Hybrid
+    - Original_Vampire
+    - Doppelgänger
+    - Siphoner
+    - The_Heretics
+    - Immortal
+    - Supernatural_Hunter
+    - The_Travelers
+    - Siren
+    - Ghost
+    
+  locations:
+    - Mystic_Falls
+    - Salvatore_Boarding_House
+    - Mystic_Grill
+    - Lockwood_Mansion
+    - Gilbert_House
+    - Whitmore_College
+    - The_Other_Side
+    - Prison_Worlds
+    - Hell
+    - Witch_Burial_Ground
+    
+  artifacts:
+    - Daylight_Amulet
+    - Moonstone
+    - White_Oak_Stake
+    - The_Cure
+    - Gilbert_Ring
+    - Gilbert_Device
+    - Gilbert_Compass
+    - Ascendant
+    - Phoenix_Stone
+    - Talismans
+    - Mystic_Falls_Founders_Bell
+    - "Emily's_Grimoire"
+    - Vervain
+    - Wolfsbane
+    
+  concepts:
+    - Sire_Bond
+    - Mind_Compulsion
+    - Dark_Magic
+    - Expression
+    - Traditional_Magic
+    - Traveler_Magic
+    - Spirit_Magic
+    - Spells_and_Rituals
+    - Nature
+    - The_Hybrid_Curse
+    - "Hunter's_Curse"
+    - "The_Travelers'_Curse"
+    - The_Crescent_Curse
+    - Gemini_Coven
+    
+  meta:
+    - The_Vampire_Diaries
+    - The_Vampire_Diaries_Universe
+    - Supernatural
+    - Timeline
+    - Crossovers
+    - Resurrection
+    - Afterlife
+    
+  seasons:
+    - Season_One
+    - Season_Two
+    - Season_Three
+    - Season_Four
+    - Season_Five
+    - Season_Six
+    - Season_Seven
+    - Season_Eight
+
+# -----------------------------------------------------------------------------
+# THE ORIGINALS (TO) - Seasons 1-5
+# -----------------------------------------------------------------------------
+TO:
+  wiki_base: "https://vampirediaries.fandom.com/wiki"
+  
+  characters:
+    # Mikaelson Family (expanded)
+    - Niklaus_Mikaelson
+    - Elijah_Mikaelson
+    - Rebekah_Mikaelson
+    - Kol_Mikaelson
+    - Freya_Mikaelson
+    - Finn_Mikaelson
+    - Hope_Mikaelson
+    - Mikael
+    - Esther_Mikaelson
+    - Dahlia
+    
+    # Main Cast TO
+    - Hayley_Marshall-Kenner
+    - Marcel_Gerard
+    - Davina_Claire
+    - Camille_O'Connell
+    - Vincent_Griffith
+    - Joshua_Rosza
+    
+    # New Orleans Characters
+    - Sophie_Deveraux
+    - Monique_Deveraux
+    - Genevieve
+    - Celeste_Dubois
+    - Jackson_Kenner
+    - Eve
+    - Aiden
+    - Lucien_Castle
+    - Tristan_de_Martel
+    - Aurora_de_Martel
+    - Jane-Anne_Deveraux
+    
+    # The Hollow / Final Villains
+    - The_Hollow
+    
+  species:
+    # TO-introduced or expanded
+    - Enhanced_Original_Vampire
+    - Upgraded_Original_Vampire
+    - Evolved_Werewolf
+    - Harvest_Witch
+    - Consecration
+    - The_Ancestors
+    
+  locations:
+    - New_Orleans
+    - French_Quarter
+    - St._Anne's_Church
+    - The_Abattoir
+    - Lafayette_Cemetery
+    - Algiers
+    - Mikaelson_Mansion
+    
+  artifacts:
+    - White_Oak_Stake
+    - The_Serratura
+    - Papa_Tunde's_Blade
+    - The_Cursed_Shackles
+    
+  concepts:
+    - The_Harvest
+    - Ancestral_Magic
+    - Sirelines
+    - The_Crescent_Curse
+    
+  seasons:
+    - Season_One_(The_Originals)
+    - Season_Two_(The_Originals)
+    - Season_Three_(The_Originals)
+    - Season_Four_(The_Originals)
+    - Season_Five_(The_Originals)
+    
+  meta:
+    - The_Originals
+
+# -----------------------------------------------------------------------------
+# LEGACIES (LEG) - Seasons 1-4
+# -----------------------------------------------------------------------------
+LEG:
+  wiki_base: "https://vampirediaries.fandom.com/wiki"
+  
+  characters:
+    # Main Cast
+    - Hope_Mikaelson
+    - Alaric_Saltzman
+    - Josie_Saltzman
+    - Lizzie_Saltzman
+    - Landon_Kirby
+    - Rafael_Waithe
+    - Milton_Greasley
+    - Kaleb_Hawkins
+    - Jed_Tien
+    - Wade_Rivers
+    
+    # Recurring / New Characters
+    - Penelope_Park
+    - Sebastian
+    - Alyssa_Chang
+    - Ethan_Machado
+    - Maya_Machado
+    - Cleo_Sowande
+    - Finch_Tarrayo
+    
+    # Villains / Monsters
+    - Malivore
+    - Ryan_Clarke
+    - The_Necromancer
+    - Triad_Industries
+    
+  species:
+    # LEG-introduced
+    - Golem
+    - Dragon
+    - Gargoyle
+    - Sphinx
+    
+  locations:
+    - Salvatore_Boarding_School_for_the_Young_&_Gifted
+    - Mystic_Falls
+    - Malivore_(Dimension)
+    - Limbo
+    
+  artifacts:
+    - There's_Always_a_Loophole
+    - Trident
+    - Triad_Industries
+    - Illusion_Ring
+    - Oneiroi
+  
+  seasons:
+    - Season_One_(Legacies)
+    - Season_Two_(Legacies)
+    - Season_Three_(Legacies)
+    - Season_Four_(Legacies)
+    
+  meta:
+    - Legacies

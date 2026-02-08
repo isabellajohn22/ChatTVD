@@ -1,0 +1,2 @@
+index/*.parquet filter=lfs diff=lfs merge=lfs -text
+index/*.index filter=lfs diff=lfs merge=lfs -text

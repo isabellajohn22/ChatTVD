@@ -1,0 +1,41 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (rebuildable from sources.yaml)
+data/raw/
+data/processed/
+
+# Secrets
+.env
+.env.local
+.streamlit/secrets.toml
+
+# Eval outputs (versioned runs are kept)
+eval/reports/
+eval/results.jsonl
+eval/summary.csv
+eval/calibration.png
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/

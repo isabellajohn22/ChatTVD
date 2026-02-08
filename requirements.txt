@@ -1,0 +1,35 @@
+# TVDU-LoreQa Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core ML/NLP
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+tiktoken>=0.5.0
+
+# Data handling
+pandas>=2.0.0
+pyarrow>=14.0.0
+
+# Web scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Configuration
+pyyaml>=6.0.0
+
+# LLM
+ollama>=0.1.0
+groq>=0.4.0  # Cloud LLM API (free tier available)
+
+# Visualization
+matplotlib>=3.7.0
+
+# Web UI
+streamlit>=1.28.0
+
+# Testing
+pytest>=7.4.0
+
+# Development
+tqdm>=4.66.0
